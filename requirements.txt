@@ -1,0 +1,10 @@
+# Ambiente verificado em Python 3.14.2.
+matplotlib==3.10.8
+numpy==2.5.3
+pillow==12.1.0
+geopandas==1.1.2
+rasterio==1.5.0
+shapely==2.1.2
+pyproj==3.7.2
+pandas==2.3.3
+pyogrio==0.12.1

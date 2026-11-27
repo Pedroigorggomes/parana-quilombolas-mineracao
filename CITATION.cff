@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite esta versão do acervo pelo DOI."
+title: "Dados e scripts do estudo sobre transição energética, mineração e territórios quilombolas na sub-bacia do rio Paranã"
+type: dataset
+authors:
+  - family-names: "Lagares Ferreira Silva"
+    given-names: "Kellen"
+  - family-names: "Manoel"
+    given-names: "Claudete"
+  - family-names: "Batista Monteiro"
+    given-names: "Douglas Rangel"
+  - family-names: "Azevedo Gloria"
+    given-names: "Milena Cristina"
+  - family-names: "Galvão Gomes"
+    given-names: "Pedro Igor"
+version: "1.0.0"
+doi: "10.5281/zenodo.24576684"
+url: "https://doi.org/10.5281/zenodo.24576684"
