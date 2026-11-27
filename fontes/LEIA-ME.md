@@ -1,0 +1,7 @@
+# Fontes e evidências
+
+- [Catálogo de bases](catalogo_bases.csv) registra as fontes consultadas, períodos, endereços oficiais, artefatos derivados e condições atribuídas a cada origem.
+- [Matriz bibliográfica](matriz_referencias.csv) relaciona as referências citadas aos metadados disponíveis e à documentação de conferência. O SHA-256 identifica o PDF consultado quando houve correspondência verificável com o inventário. Os endereços oficiais permitem consultar o exemplar na origem.
+- [Origem dos mosaicos MapBiomas](mapbiomas_origem_anuais.csv) registra a coleção, a resolução, os endereços, os tamanhos e os identificadores da consulta aos mosaicos de 2006, 2016 e 2025. ETag e CRC32C são os identificadores fornecidos pelo servidor. SHA-256 de fragmentos identifica os extratos locais da tabulação.
+
+As bases de órgãos e projetos externos conservam suas condições de uso, atribuição, escopo e atualização. A Coleção 11 do MapBiomas é licenciada sob [CC BY 4.0](https://brasil.mapbiomas.org/iniciativas-e-produtos/cobertura-e-uso-da-terra/cobertura-30m/cobertura/). A origem de dados da ANA consta no [portal SNIRH](https://www2.snirh.gov.br/portal/snirh). O portal da ANM indica a [oferta e atualização de bases abertas](https://www.gov.br/anm/pt-br/acesso-a-informacao/dados-abertos/pda_anm_2024_2026.pdf). O [Acervo Fundiário](https://acervofundiario.incra.gov.br/acervo/login.php) integra a política de dados abertos do Incra.
