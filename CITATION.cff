@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite esta versão do acervo pelo DOI."
+message: "Cite esta versão do acervo pelo DOI. / Please cite this version of the package by its DOI."
 title: "Dados e scripts do estudo sobre transição energética, mineração e territórios quilombolas na sub-bacia do rio Paranã"
 type: dataset
 authors:
@@ -13,6 +13,14 @@ authors:
     given-names: "Milena Cristina"
   - family-names: "Galvão Gomes"
     given-names: "Pedro Igor"
-version: "1.0.0"
+version: "1.1.0"
+date-released: "2026-11-29"
 doi: "10.5281/zenodo.24576684"
 url: "https://doi.org/10.5281/zenodo.24576684"
+abstract: "Dados e scripts de reprodução, em português e em inglês (pasta en/). Replication data and code, in Portuguese and English (en/ folder)."
+keywords:
+  - "mineração"
+  - "territórios quilombolas"
+  - "critical minerals"
+  - "mining claims"
+  - "quilombola territories"

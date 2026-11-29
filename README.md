@@ -1,10 +1,12 @@
 # Dados e scripts do estudo sobre transição energética, mineração e territórios quilombolas na sub-bacia do rio Paranã
 
-Acervo de reprodução do estudo da porção tocantinense da sub-bacia ANA/DNAEE 021. Versão 1.0.0, 2026.
+**Português** · [English](en/README.md)
+
+Acervo de reprodução do estudo da porção tocantinense da sub-bacia ANA/DNAEE 021. Versão 1.1.0, 2026. A versão 1.1.0 torna o acervo bilíngue: a edição em português continua na raiz e a edição em inglês está em [en/](en/). Dados, métodos e resultados da versão 1.0.0 não mudaram.
 
 **Autores:** Kellen Lagares Ferreira Silva, Claudete Manoel, Douglas Rangel Batista Monteiro, Milena Cristina Azevedo Gloria e Pedro Igor Galvão Gomes.
 
-**Citação:** LAGARES FERREIRA SILVA, Kellen et al. **Dados e scripts do estudo sobre transição energética, mineração e territórios quilombolas na sub-bacia do rio Paranã**. Versão 1.0.0. Zenodo, 2026. [DOI 10.5281/zenodo.24576684](https://doi.org/10.5281/zenodo.24576684).
+**Citação:** LAGARES FERREIRA SILVA, Kellen et al. **Dados e scripts do estudo sobre transição energética, mineração e territórios quilombolas na sub-bacia do rio Paranã**. Versão 1.1.0. Zenodo, 2026. [DOI 10.5281/zenodo.24576684](https://doi.org/10.5281/zenodo.24576684).
 
 ## Organização
 
@@ -14,6 +16,7 @@ Acervo de reprodução do estudo da porção tocantinense da sub-bacia ANA/DNAEE
 | [fontes/](fontes/) | Catálogo com fontes oficiais, links de download, edição, datas, relação com os recortes e hashes dos originais disponíveis, além da matriz bibliográfica |
 | [scripts/](scripts/) | Rotinas numeradas de aquisição e checagem da ANM, cálculos, gráficos, tabela e mapas |
 | [figuras/](figuras/) | Oito figuras do artigo, acompanhadas das legendas e fontes |
+| [en/](en/) | Edição em inglês: documentação, scripts 03, 04 e 06 com rótulos em inglês, as oito figuras em inglês e cinco figuras novas do artigo em inglês sobre minerais críticos (`en/figures/exis/`) |
 | [SHA256SUMS.txt](SHA256SUMS.txt) | SHA-256 de cada arquivo do acervo |
 
 ## Tratamento dos dados
@@ -37,6 +40,8 @@ python -B scripts/03_reproduzir_graficos_e_tabela.py
 python -B scripts/04_reproduzir_mapas.py
 python -B scripts/05_verificar_integridade.py
 ```
+
+Para as figuras em inglês, inclusive as do artigo sobre minerais críticos, rode `python -B en/scripts/03_reproduzir_graficos_e_tabela.py`, `python -B en/scripts/04_reproduzir_mapas.py` e `python -B en/scripts/06_figures_exis.py`, também a partir da raiz. Os resultados vão para `resultados_reproduzidos/en/`. O script 06 classifica os processos pela associação da substância com tecnologias de baixo carbono: direta (IEA, 2021), indireta ou sem associação identificada, com 237, 84 e 671 processos.
 
 Os três scripts analíticos executam com os arquivos fornecidos e gravam os resultados em `resultados_reproduzidos/`. O [guia dos scripts](scripts/README.md) descreve os arquivos produzidos e como verificar ou baixar os originais da ANM. A reprodução foi testada com os dados deste pacote. Os 992 processos ativos, a cobertura de 63,84% e as 14 localidades com incidência foram conferidos. A leitura espacial indica pressão territorial potencial, e a série histórica usa o ano de protocolo dos processos ativos na data de coleta.
 
